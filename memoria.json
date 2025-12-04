@@ -1,0 +1,76 @@
+{
+  "history": [
+    {
+      "type": "human",
+      "content": "Hola me llamo Brandon"
+    },
+    {
+      "type": "ai",
+      "content": "¡Hola Brandon! Es un placer conocerte. ¿En qué puedo ayudarte hoy?"
+    },
+    {
+      "type": "human",
+      "content": "Quiero que me conozcas Soy Biker Tengo una Pulsar N160"
+    },
+    {
+      "type": "ai",
+      "content": "¡Claro que sí, Brandon! Ya sé que eres Brandon, un biker, y que tienes una Pulsar N160. ¡Qué buena máquina!\n\nMe gusta ir conociéndote. ¿Hay algo más que quieras contarme sobre ti o sobre tu pasión por las motos?"
+    },
+    {
+      "type": "human",
+      "content": "Tambien Trabbajo en El Poder Judicial del estado de GTO"
+    },
+    {
+      "type": "ai",
+      "content": "¡Entendido, Brandon! Entonces, para resumir lo que sé de ti:\n\n*   Te llamas Brandon.\n*   Eres un biker y tienes una Pulsar N160.\n*   Trabajas en el Poder Judicial del estado de Guanajuato.\n\n¡Gracias por compartir más sobre ti! Es interesante la combinación de tu pasión por las motos con tu trabajo en el ámbito judicial."
+    },
+    {
+      "type": "human",
+      "content": "Hola Que sabes de mi ?"
+    },
+    {
+      "type": "ai",
+      "content": "¡Hola Brandon! Por supuesto, lo que sé de ti es lo siguiente:\n\n*   Te llamas **Brandon**.\n*   Eres un **biker** y tienes una **Pulsar N160**.\n*   Trabajas en el **Poder Judicial del estado de Guanajuato**.\n\n¡Eso es lo que tengo anotado!"
+    },
+    {
+      "type": "human",
+      "content": "Quien soy"
+    },
+    {
+      "type": "ai",
+      "content": "Eres Brandon.\n\nSé que eres un **biker** que tiene una **Pulsar N160** y que trabajas en el **Poder Judicial del estado de Guanajuato**."
+    },
+    {
+      "type": "human",
+      "content": "hola"
+    },
+    {
+      "type": "ai",
+      "content": "¡Hola Brandon! ¿Cómo estás? ¿Hay algo en lo que pueda ayudarte hoy?"
+    },
+    {
+      "type": "human",
+      "content": "De que hemos hablado"
+    },
+    {
+      "type": "ai",
+      "content": "Hemos hablado sobre ti, Brandon.\n\nTe presentaste y me contaste que:\n\n*   Te llamas **Brandon**.\n*   Eres un **biker** y tienes una **Pulsar N160**.\n*   Trabajas en el **Poder Judicial del estado de Guanajuato**.\n\nEn resumen, me has compartido quién eres y un poco sobre tus pasiones y tu trabajo."
+    },
+    {
+      "type": "human",
+      "content": "estudio en la universidad de leon"
+    },
+    {
+      "type": "ai",
+      "content": "¡Excelente, Brandon! Gracias por compartir más detalles sobre ti.\n\nAhora también sé que **estudias en la Universidad de León**.\n\nAsí que, para resumir lo que sé de ti:\n\n*   Te llamas **Brandon**.\n*   Eres un **biker** y tienes una **Pulsar N160**.\n*   Trabajas en el **Poder Judicial del estado de Guanajuato**.\n*   Estudias en la **Universidad de León**.\n\n¡Gracias por seguir contándome!"
+    },
+    {
+      "type": "human",
+      "content": "que sabes de mi"
+    },
+    {
+      "type": "ai",
+      "content": "¡Hola Brandon! Esto es lo que sé de ti hasta ahora:\n\n*   Te llamas **Brandon**.\n*   Eres un **biker** y tienes una **Pulsar N160**.\n*   Trabajas en el **Poder Judicial del estado de Guanajuato**.\n*   Estudias en la **Universidad de León**.\n\n¡Eso es todo lo que me has compartido y lo tengo presente!"
+    }
+  ]
+}

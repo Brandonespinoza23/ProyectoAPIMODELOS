@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Modelos LLLM</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* =====================
+   Estilo general para toda la ventana y widgets
+   ===================== */
+QMainWindow {
+    background-color: #f9f9f9;
+    color: #333333;
+    font-family: &quot;Segoe UI&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif;
+    font-size: 10pt;
+}
+
+/* =====================
+   Estilo para los QWidgets
+   ===================== */
+QWidget {
+    background-color: #f9f9f9;
+    color: #333333;
+}
+
+/* =====================
+   Estilo para QMenuBar
+   ===================== */
+QMenuBar {
+    background-color: #ffffff;
+    color: #333333;
+    border-bottom: 1px solid #dcdcdc;
+}
+
+QMenuBar::item {
+    spacing: 3px;
+    padding: 5px 15px;
+    background: transparent;
+}
+
+QMenuBar::item:selected {
+    background-color: #e6f0ff;
+    color: #000000;
+    border-radius: 4px;
+}
+
+/* =====================
+   Estilo para QMenu y QAction
+   ===================== */
+QMenu {
+    background-color: #ffffff;
+    border: 1px solid #dcdcdc;
+    padding: 5px;
+    color: #333333;
+}
+
+QMenu::item {
+    padding: 5px 25px 5px 20px;
+    background-color: transparent;
+}
+
+QMenu::item:selected {
+    background-color: #e6f0ff;
+    color: #000000;
+}
+
+/* =====================
+   Estilo para QStatusBar
+   ===================== */
+QStatusBar {
+    background-color: #ffffff;
+    color: #333333;
+    border-top: 1px solid #dcdcdc;
+    padding: 3px 5px;
+}
+
+/* =====================
+   Estilo para botones, line edits y otros elementos internos
+   ===================== */
+QPushButton {
+    background-color: #e6f0ff;
+    color: #000000;
+    border: 1px solid #a3c0ff;
+    border-radius: 4px;
+    padding: 5px 10px;
+}
+
+QPushButton:hover {
+    background-color: #d0e0ff;
+}
+
+QPushButton:pressed {
+    background-color: #a3c0ff;
+    color: #ffffff;
+}
+
+QLineEdit, QTextEdit, QPlainTextEdit {
+    background-color: #ffffff;
+    border: 1px solid #dcdcdc;
+    border-radius: 4px;
+    padding: 3px 5px;
+    selection-background-color: #a3c0ff;
+    selection-color: #ffffff;
+}
+</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuModelos">
+    <property name="title">
+     <string>Modelos</string>
+    </property>
+    <addaction name="actionBasicos"/>
+    <addaction name="actionLangChain"/>
+    <addaction name="separator"/>
+    <addaction name="actionSalir"/>
+   </widget>
+   <addaction name="menuModelos"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionBasicos">
+   <property name="text">
+    <string>Basicos</string>
+   </property>
+  </action>
+  <action name="actionLangChain">
+   <property name="text">
+    <string>LangChain</string>
+   </property>
+  </action>
+  <action name="actionSalir">
+   <property name="text">
+    <string>Salir</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
